@@ -21,6 +21,6 @@ text, one accent color on the horizontal rules, standard section headings and pl
 
 ## Contact
 
-- Email: [jason@twiddlebox.io](mailto:jason@twiddlebox.io)
+- Email: [jrhogan@gmail.com](mailto:jrhogan@gmail.com)
 - LinkedIn: [linkedin.com/in/jason-hogan1](https://www.linkedin.com/in/jason-hogan1/)
 - GitHub: [github.com/jrhogan77](https://github.com/jrhogan77)
